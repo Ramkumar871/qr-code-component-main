@@ -1,0 +1,38 @@
+body{
+    background-color:hsl(212, 45%, 89%) ;
+}
+div{
+    
+    border-radius: 10px;
+    width: 5cm;
+    height: 9cm;
+    background-color: hsl(0, 0%, 100%);
+    justify-self: center;
+    position: relative;
+    top: 3cm;
+    padding-left: 0.6cm;
+    padding-top: 0.3cm;
+}
+img{
+    width: 190px;
+    border-radius: 10px;
+    position: relative;
+    right: 0.3cm;
+}
+h4{
+    font-family: 'Outfit';
+    font-size: 15px;
+    font-weight: 700;
+    position: relative;
+    bottom: 0.7cm;
+    right: 0.5cm;
+}
+span>pre{
+    font-family: 'Outfit';
+    color:  hsl(216, 15%, 48%);
+    font-weight: 400;
+    font-size: 12px;
+    position: relative;
+    right: 0.6cm;
+    bottom: 0.8cm;
+}
